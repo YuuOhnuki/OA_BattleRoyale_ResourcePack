@@ -1,3 +1,13 @@
+# OA BattleRoyale Resources 1.9.52
+
+## v1.9.52
+
+現在の組み合わせ：データパック1.9.302＋プラグイン0.116.0＋リソースパック1.9.52。
+
+- ゆうあの帽子（`oa:yuua`）をかぶる位置を1px下に（head の translation 7→6）。
+
+JSONの解析のみ。実クライアントでの見た目は未確認。
+
 # OA BattleRoyale Resources 1.9.51
 
 ## v1.9.51
