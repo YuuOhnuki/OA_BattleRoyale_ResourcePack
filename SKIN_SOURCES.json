@@ -1,5 +1,5 @@
 {
-  "version": "1.9.49",
+  "version": "1.9.50",
   "target": "Java 26.3",
   "retrieved_date_jst": "2026-10-31",
   "profiles": [
@@ -50,6 +50,30 @@
     {
       "file": "assets/oa/textures/item/katana.png",
       "source": "source/build_katana_1_9_49.py で描いた16×16のオリジナル（外部画像なし）。アシスト武器の刀、1.9.49"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_front.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_back.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_top.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_east.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_west.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+    },
+    {
+      "file": "assets/oa/textures/item/yu_box_bottom.png",
+      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
     }
   ],
   "map_preview_update_1_9_48": {

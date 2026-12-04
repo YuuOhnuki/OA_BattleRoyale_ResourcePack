@@ -17,11 +17,6 @@
     },
     {
       "type": "minecraft:single",
-      "resource": "oa:item/yu_pack",
-      "sprite": "oa:item/yu_pack"
-    },
-    {
-      "type": "minecraft:single",
       "resource": "oa:item/yuttari_body",
       "sprite": "oa:item/yuttari_body"
     },
@@ -212,23 +207,33 @@
     },
     {
       "type": "minecraft:single",
-      "resource": "oa:item/yu_peace_reference",
-      "sprite": "oa:item/yu_peace_reference"
+      "resource": "oa:item/yu_box_front",
+      "sprite": "oa:item/yu_box_front"
     },
     {
       "type": "minecraft:single",
-      "resource": "oa:item/yu_peace_side",
-      "sprite": "oa:item/yu_peace_side"
+      "resource": "oa:item/yu_box_back",
+      "sprite": "oa:item/yu_box_back"
     },
     {
       "type": "minecraft:single",
-      "resource": "oa:item/yu_peace_lid",
-      "sprite": "oa:item/yu_peace_lid"
+      "resource": "oa:item/yu_box_top",
+      "sprite": "oa:item/yu_box_top"
     },
     {
       "type": "minecraft:single",
-      "resource": "oa:item/yu_peace_cigarette",
-      "sprite": "oa:item/yu_peace_cigarette"
+      "resource": "oa:item/yu_box_east",
+      "sprite": "oa:item/yu_box_east"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "oa:item/yu_box_west",
+      "sprite": "oa:item/yu_box_west"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "oa:item/yu_box_bottom",
+      "sprite": "oa:item/yu_box_bottom"
     }
   ]
 }
