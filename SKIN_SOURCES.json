@@ -1,5 +1,5 @@
 {
-  "version": "1.9.59",
+  "version": "1.9.60",
   "target": "Java 26.3",
   "retrieved_date_jst": "2026-10-31",
   "profiles": [
@@ -53,32 +53,32 @@
     },
     {
       "file": "assets/oa/textures/item/yu_box_front.png",
-      "source": "2026-12-13提供の背面を参考にimagegenで補完した正面図案。source/yu_1_9_59/front.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
-      "source_sha256": "3cd5fbc40aad1ecdcc9fdd35be0196852822f927d8a9439d02ee305735c06c4f"
+      "source": "ユーザー提供画像（2026-12-13、差し替え依頼）。source/yu_1_9_60/front.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
+      "source_sha256": "b323c3504c0e469beb0eeee33018b0cffcce6900cd27f8c0fb6b479b4c824717"
     },
     {
       "file": "assets/oa/textures/item/yu_box_back.png",
-      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/back.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
-      "source_sha256": "345745d25d39c46959a591d780886b6a214b3117d4639dc61c907c590ac603e0"
+      "source": "ユーザー提供画像（2026-12-13、差し替え依頼）。source/yu_1_9_60/back.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
+      "source_sha256": "91a10f9d928241d9a0c2be82c46d0a41380681e75dcd04cd193db9d73cf3420a"
     },
     {
       "file": "assets/oa/textures/item/yu_box_top.png",
-      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/top.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
-      "source_sha256": "fda0b2abd2ac83d26e45df7160dcdd667ca382ad003d99dbcb49101cec7ed4ce"
+      "source": "ユーザー提供画像（2026-12-13、差し替え依頼）。source/yu_1_9_60/top.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
+      "source_sha256": "3c11c26d19fbc3fc068330e51d2ceaf43478d168d329ef6285bd7406e829a70a"
     },
     {
       "file": "assets/oa/textures/item/yu_box_east.png",
-      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/east.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
-      "source_sha256": "6ab6b4a80f424ef6009a95244cf5c78983cc9873a825af64d796aed168238010"
+      "source": "ユーザー提供画像（2026-12-13、差し替え依頼）。source/yu_1_9_60/east.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
+      "source_sha256": "8b71e56dc53b48da5abd326f8d63f31d25ac5308e30cf1d769cff96ac4e658ca"
     },
     {
       "file": "assets/oa/textures/item/yu_box_west.png",
-      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/west.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
-      "source_sha256": "c6a405c2ce98b7aa06651ae90a21f820aa8bdb830bcf8472d7607ec191b1a65b"
+      "source": "ユーザー提供画像（2026-12-13、差し替え依頼）。source/yu_1_9_60/west.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
+      "source_sha256": "57b581e95266a168bc9445dc43fe261d3d0620f8584c976a0c7d9a972dbf5850"
     },
     {
       "file": "assets/oa/textures/item/yu_box_bottom.png",
-      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/bottom.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source": "ユーザー提供画像（2026-12-13、前回の底面を維持）。source/yu_1_9_60/bottom.png を source/build_yu_1_9_60.py でUV用に変換。1.9.60",
       "source_sha256": "35e151a508a9cf7d32dc3318e8472a8dac240cfb441dc21de23e51f7bde7586e"
     }
   ],
