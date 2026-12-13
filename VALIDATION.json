@@ -1,5 +1,5 @@
 {
-  "version": "1.9.42",
+  "version": "1.9.59",
   "json": "pass",
   "all_model_sprites_same_items_atlas": "pass",
   "explicit_sprites": 24,
@@ -11,7 +11,7 @@
   "equipped_head_rendering": "not tested",
   "server_load": "not tested",
   "yu_orientation": "hand contexts Y+180; readable label both broad faces; UV not mirrored; runtime not tested",
-  "resourcepack_version": "1.9.14",
+  "resourcepack_version": "1.9.59",
   "killing_mask193": {
     "face_file": "unchanged supplied KillingFace.png, 32x32",
     "armor_atlas": "256x128; exact face at head-front UV 8,8; transparent sides/back except gray strap",
@@ -90,5 +90,14 @@
     "actual_player_height": "not measured",
     "server_client_multiplayer": "not tested"
   },
-  "status_icons": "generated 16x8 RGBA bitmap / 2 glyphs, client rendering unverified"
+  "status_icons": "generated 16x8 RGBA bitmap / 2 glyphs, client rendering unverified",
+  "yu_1_9_59": {
+    "static_validation": "pass: 82 JSONs, all OA model textures resolved through atlas aliases, six RGBA power-of-two opaque PNGs, full-face UVs, unchanged display transforms and item ID",
+    "validator": "source/validate_yu_1_9_59.py",
+    "generic_skill_validator": "reports existing oa:material aliases as missing files; atlas-aware validation resolves them to vanilla sprites",
+    "sources": "five supplied images and imagegen front supplement",
+    "offline_preview": "dist/yu-1.9.59-faces.png",
+    "minecraft_client_rendering": "not tested",
+    "gameplay_changed": false
+  }
 }

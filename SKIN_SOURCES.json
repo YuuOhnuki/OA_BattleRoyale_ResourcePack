@@ -1,5 +1,5 @@
 {
-  "version": "1.9.58",
+  "version": "1.9.59",
   "target": "Java 26.3",
   "retrieved_date_jst": "2026-10-31",
   "profiles": [
@@ -53,27 +53,33 @@
     },
     {
       "file": "assets/oa/textures/item/yu_box_front.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "2026-12-13提供の背面を参考にimagegenで補完した正面図案。source/yu_1_9_59/front.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "3cd5fbc40aad1ecdcc9fdd35be0196852822f927d8a9439d02ee305735c06c4f"
     },
     {
       "file": "assets/oa/textures/item/yu_box_back.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/back.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "345745d25d39c46959a591d780886b6a214b3117d4639dc61c907c590ac603e0"
     },
     {
       "file": "assets/oa/textures/item/yu_box_top.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/top.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "fda0b2abd2ac83d26e45df7160dcdd667ca382ad003d99dbcb49101cec7ed4ce"
     },
     {
       "file": "assets/oa/textures/item/yu_box_east.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/east.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "6ab6b4a80f424ef6009a95244cf5c78983cc9873a825af64d796aed168238010"
     },
     {
       "file": "assets/oa/textures/item/yu_box_west.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/west.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "c6a405c2ce98b7aa06651ae90a21f820aa8bdb830bcf8472d7607ec191b1a65b"
     },
     {
       "file": "assets/oa/textures/item/yu_box_bottom.png",
-      "source": "ユーザー提供のたばこの箱の写真6枚（2026-12-04）から source/build_yu_1_9_50.py で箱の範囲を切り出して縮小。ゆー：オーバーワークのモチーフ、1.9.50"
+      "source": "ユーザー提供画像（2026-12-13）。source/yu_1_9_59/bottom.png を source/build_yu_1_9_59.py でUV用に変換。1.9.59",
+      "source_sha256": "35e151a508a9cf7d32dc3318e8472a8dac240cfb441dc21de23e51f7bde7586e"
     }
   ],
   "map_preview_update_1_9_48": {
